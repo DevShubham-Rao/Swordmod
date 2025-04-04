@@ -7,7 +7,7 @@ import org.slf4j.LoggerFactory;
 
 public class SwordMod implements ModInitializer {
 	public static final String MOD_ID = "swordmod";
-	//I am a diddy
+
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	@Override
